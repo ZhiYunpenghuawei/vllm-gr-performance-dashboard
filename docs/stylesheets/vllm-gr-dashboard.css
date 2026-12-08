@@ -1,0 +1,727 @@
+.vgr-dashboard {
+  --vgr-ink: #142433;
+  --vgr-muted: #657889;
+  --vgr-line: rgba(30, 80, 110, 0.16);
+  --vgr-panel: rgba(255, 255, 255, 0.92);
+  --vgr-accent: #0f8f86;
+  --vgr-blue: #1787b8;
+  --vgr-warn: #b56b16;
+  --vgr-danger: #b83d45;
+  color: var(--vgr-ink);
+}
+
+.vgr-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.8rem;
+  margin: 1.2rem 0 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--vgr-line);
+  border-radius: 14px;
+  background: var(--vgr-panel);
+}
+
+.vgr-control {
+  display: grid;
+  gap: 0.28rem;
+}
+
+.vgr-control label {
+  color: var(--vgr-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.vgr-control select {
+  min-width: 150px;
+  height: 2.3rem;
+  padding: 0 2rem 0 0.72rem;
+  border: 1px solid var(--vgr-line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--vgr-ink);
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+.vgr-count {
+  margin: 0 0 0 auto !important;
+  color: var(--vgr-muted) !important;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+}
+
+.vgr-latest {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.8fr) minmax(460px, 1.35fr);
+  gap: 1rem 1.5rem;
+  padding: 1.25rem;
+  border: 1px solid var(--vgr-line);
+  border-radius: 16px;
+  background: var(--vgr-panel);
+}
+
+.vgr-hero-copy h2 {
+  margin: 0.7rem 0 0.4rem;
+  color: var(--vgr-ink);
+  font-size: 1.45rem;
+  letter-spacing: -0.02em;
+  text-transform: none;
+}
+
+.vgr-hero-copy > p {
+  margin: 0;
+  font-size: 0.93rem;
+}
+
+.vgr-hero-label,
+.vgr-tags,
+.vgr-chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.65rem;
+}
+
+.vgr-hero-label > span {
+  color: var(--vgr-muted);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.76rem;
+}
+
+.vgr-tags {
+  margin-top: 0.9rem;
+}
+
+.vgr-tags span {
+  padding: 0.3rem 0.5rem;
+  border-radius: 6px;
+  background: rgba(23, 135, 184, 0.07);
+  color: #31556a;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.72rem;
+}
+
+.vgr-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.vgr-kpi {
+  min-width: 0;
+  padding: 0.8rem;
+  border-left: 2px solid var(--vgr-accent);
+  background: rgba(15, 143, 134, 0.055);
+}
+
+.vgr-kpi p,
+.vgr-kpi span {
+  margin: 0 !important;
+  color: var(--vgr-muted) !important;
+  font-size: 0.72rem;
+}
+
+.vgr-kpi strong {
+  display: block;
+  margin: 0.22rem 0;
+  color: var(--vgr-ink);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 1.13rem;
+  white-space: nowrap;
+}
+
+.vgr-kpi strong small {
+  color: var(--vgr-muted);
+  font-size: 0.66rem;
+  font-weight: 500;
+}
+
+.vgr-section {
+  margin-top: 1rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--vgr-line);
+  border-radius: 14px;
+  background: var(--vgr-panel);
+}
+
+.vgr-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.65rem;
+}
+
+.vgr-section-head h2 {
+  margin: 0;
+  color: var(--vgr-ink);
+  font-size: 1.05rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.vgr-section-head > p {
+  margin: 0 !important;
+  font-size: 0.8rem;
+}
+
+.vgr-config-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.7rem;
+  margin: 0;
+}
+
+.vgr-config-grid > div {
+  padding: 0.72rem 0.82rem;
+  border: 1px solid var(--vgr-line);
+  border-radius: 10px;
+  background: var(--vgr-panel);
+}
+
+.vgr-config-grid dt {
+  color: var(--vgr-muted);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.vgr-config-grid dd {
+  margin: 0.28rem 0 0;
+  color: var(--vgr-ink);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.82rem;
+  overflow-wrap: anywhere;
+}
+
+.vgr-methodology {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.vgr-methodology p {
+  margin: 0;
+  color: var(--vgr-muted);
+  line-height: 1.65;
+}
+
+.vgr-methodology strong { color: var(--vgr-ink); }
+
+.vgr-breakdown-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--vgr-line);
+  border-radius: 12px;
+}
+
+.vgr-breakdown-table {
+  width: 100%;
+  min-width: 540px;
+  border-collapse: collapse;
+  font-family: "IBM Plex Mono", monospace;
+}
+
+.vgr-breakdown-table th,
+.vgr-breakdown-table td {
+  padding: 0.68rem 0.82rem;
+  border-bottom: 1px solid var(--vgr-line);
+  text-align: right;
+}
+
+.vgr-breakdown-table thead th {
+  color: var(--vgr-muted);
+  background: rgba(23, 135, 184, 0.05);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.vgr-breakdown-table th:first-child { text-align: left; }
+.vgr-breakdown-table tbody tr:last-child > * { border-bottom: 0; }
+.vgr-breakdown-table tbody th { color: var(--vgr-ink); font-size: 0.78rem; }
+.vgr-breakdown-table tbody th small {
+  display: block;
+  margin-top: 0.12rem;
+  color: var(--vgr-muted);
+  font-size: 0.59rem;
+  font-weight: 500;
+}
+.vgr-breakdown-table td { color: var(--vgr-ink); font-size: 0.9rem; font-weight: 700; }
+.vgr-breakdown-table td small { color: var(--vgr-muted); font-size: 0.62rem; font-weight: 500; }
+.vgr-breakdown-table tr.is-gpu-compute { background: rgba(23, 135, 184, 0.055); }
+.vgr-breakdown-table tr.is-gpu-wait { background: rgba(181, 107, 22, 0.045); }
+.vgr-breakdown-table .vgr-na { color: var(--vgr-muted); font-weight: 500; }
+.vgr-breakdown-note { margin: 0.55rem 0 0 !important; color: var(--vgr-muted); font: 0.68rem "IBM Plex Mono", monospace; }
+
+.vgr-kicker {
+  margin: 0 0 0.12rem !important;
+  color: var(--vgr-accent) !important;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.vgr-chart {
+  min-height: 260px;
+  overflow-x: auto;
+}
+
+.vgr-chart svg {
+  display: block;
+  width: 100%;
+  min-width: 620px;
+  height: auto;
+}
+
+.vgr-trend-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.vgr-trend-card {
+  min-width: 0;
+  padding: 0.8rem;
+  border: 1px solid var(--vgr-line);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.58);
+}
+
+.vgr-trend-card-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.35rem;
+}
+
+.vgr-trend-card-head strong { color: var(--vgr-ink); }
+.vgr-trend-card-head span { color: var(--vgr-muted); font: 0.68rem "IBM Plex Mono", monospace; }
+.vgr-trend-card .vgr-chart { min-height: 180px; }
+.vgr-trend-card .vgr-chart svg { min-width: 0; }
+
+.vgr-grid-line { stroke: rgba(30, 80, 110, 0.12); stroke-width: 1; }
+.vgr-axis-label { fill: #718391; font: 11px "IBM Plex Mono", monospace; }
+.vgr-axis-title { fill: #536a7a; font: 12px "Space Grotesk", sans-serif; font-weight: 600; }
+.vgr-value-label { fill: var(--vgr-ink); font: 11px "IBM Plex Mono", monospace; font-weight: 600; }
+.vgr-trend-line { fill: none; stroke: var(--vgr-accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.vgr-point circle,
+.vgr-point rect { fill: #fff; stroke: var(--vgr-accent); stroke-width: 3; }
+.vgr-trend-line.is-series-0,
+.vgr-point.is-series-0 circle,
+.vgr-point.is-series-0 rect { stroke: var(--vgr-accent); }
+.vgr-trend-line.is-series-1,
+.vgr-point.is-series-1 circle,
+.vgr-point.is-series-1 rect { stroke: var(--vgr-warn); }
+.vgr-trend-line.is-series-2,
+.vgr-point.is-series-2 circle,
+.vgr-point.is-series-2 rect { stroke: #7b61a8; }
+.vgr-series-legend .vgr-axis-label { font-size: 10px; }
+.vgr-latency-cards {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.vgr-latency-card {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.62rem 0.7rem;
+  border-left: 2px solid var(--vgr-blue);
+  background: rgba(23, 135, 184, 0.05);
+}
+
+.vgr-latency-card.is-caution {
+  border-left-color: var(--vgr-warn);
+  background: rgba(181, 107, 22, 0.05);
+}
+
+.vgr-latency-card > div strong {
+  display: block;
+  font-family: "IBM Plex Mono", monospace;
+}
+
+.vgr-latency-card > div span {
+  color: var(--vgr-warn);
+  font-size: 0.62rem;
+}
+
+.vgr-latency-card dl {
+  display: grid;
+  grid-template-columns: repeat(4, auto 1fr);
+  gap: 0.15rem 0.35rem;
+  margin: 0;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.68rem;
+}
+
+.vgr-latency-card dt { color: var(--vgr-muted); font-weight: 500; }
+.vgr-latency-card dd { margin: 0; color: var(--vgr-ink); font-weight: 600; }
+
+.vgr-beam-profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.vgr-profile-card {
+  padding: 0.9rem;
+  border: 1px solid var(--vgr-line);
+  border-radius: 10px;
+  background: rgba(23, 135, 184, 0.035);
+}
+
+.vgr-profile-title,
+.vgr-profile-legend,
+.vgr-profile-legend span {
+  display: flex;
+  align-items: center;
+}
+
+.vgr-profile-title { justify-content: space-between; gap: 0.8rem; }
+.vgr-profile-title strong { font-family: "IBM Plex Mono", monospace; }
+.vgr-profile-title span { color: var(--vgr-muted); font-size: 0.74rem; }
+
+.vgr-stack-bar {
+  display: flex;
+  height: 1rem;
+  margin: 0.75rem 0;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(30, 80, 110, 0.09);
+}
+
+.vgr-stack-bar > span { min-width: 1px; }
+.vgr-stack-bar .is-prefill { background: var(--vgr-blue); }
+.vgr-stack-bar .is-decode { background: var(--vgr-accent); }
+.vgr-stack-bar .is-sort { background: var(--vgr-warn); }
+.vgr-stack-bar .is-hit { background: var(--vgr-accent); }
+.vgr-stack-bar .is-miss { background: var(--vgr-danger); }
+
+.vgr-profile-legend { flex-wrap: wrap; gap: 0.45rem 1rem; }
+.vgr-profile-legend span { gap: 0.35rem; color: var(--vgr-muted); font-size: 0.72rem; }
+.vgr-profile-legend strong { color: var(--vgr-ink); font-family: "IBM Plex Mono", monospace; }
+.vgr-profile-legend i { width: 0.62rem; height: 0.62rem; border-radius: 3px; }
+.vgr-profile-legend i.is-prefill { background: var(--vgr-blue); }
+.vgr-profile-legend i.is-decode,
+.vgr-profile-legend i.is-hit { background: var(--vgr-accent); }
+.vgr-profile-legend i.is-sort { background: var(--vgr-warn); }
+.vgr-profile-legend i.is-miss { background: var(--vgr-danger); }
+
+.vgr-run-list {
+  display: grid;
+  gap: 0.42rem;
+}
+
+/* A row is [selectable content][provenance links]. Only the content half is a
+   button: the PR and commit anchors sit beside it as siblings, which keeps them
+   out of a <button> (invalid HTML) and off the row's own click target. */
+.vgr-run-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.68rem 0.75rem;
+  border: 1px solid var(--vgr-line);
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.vgr-run-select {
+  display: grid;
+  grid-template-columns: 92px minmax(260px, 1fr) 110px;
+  align-items: center;
+  gap: 0.8rem;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--vgr-ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+/* :focus-within keeps the highlight up while a link inside the row has focus. */
+.vgr-run-row:hover,
+.vgr-run-row:focus-within,
+.vgr-run-row.is-active {
+  border-color: rgba(15, 143, 134, 0.55);
+  background: rgba(15, 143, 134, 0.055);
+}
+
+.vgr-run-select:focus { outline: none; }
+
+.vgr-run-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.28rem;
+  max-width: 14rem;
+  color: var(--vgr-ink);
+}
+
+.vgr-run-link {
+  padding: 0.1rem 0.4rem;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.08);
+  color: inherit;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.64rem;
+  line-height: 1.5;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.vgr-run-link:hover { border-color: rgba(99, 102, 241, 0.75); }
+
+.vgr-run-link.is-commit {
+  border-color: rgba(15, 143, 134, 0.3);
+  background: rgba(15, 143, 134, 0.08);
+}
+
+.vgr-run-link.is-commit:hover { border-color: rgba(15, 143, 134, 0.75); }
+
+.vgr-run-link.is-more {
+  border-color: transparent;
+  background: none;
+  color: var(--vgr-muted);
+}
+
+.vgr-run-date {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.vgr-run-main,
+.vgr-run-result {
+  display: grid;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.vgr-run-main strong {
+  overflow: hidden;
+  font-size: 0.86rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vgr-run-main small,
+.vgr-run-result small {
+  color: var(--vgr-muted);
+  font-size: 0.67rem;
+}
+
+.vgr-run-result {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.8rem;
+}
+
+.vgr-empty {
+  display: grid;
+  place-items: center;
+  min-height: 180px;
+  padding: 1rem;
+  color: var(--vgr-muted);
+  text-align: center;
+}
+
+.vgr-empty.is-error { color: var(--vgr-danger); }
+
+@media (max-width: 980px) {
+  .vgr-latest,
+  .vgr-trend-grid,
+  .vgr-beam-profile-grid,
+  .vgr-methodology { grid-template-columns: 1fr; }
+  .vgr-config-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vgr-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vgr-run-select { grid-template-columns: 84px minmax(180px, 1fr); }
+  .vgr-run-links { max-width: 8.5rem; }
+  .vgr-run-result { display: none; }
+}
+
+@media (max-width: 640px) {
+  .vgr-config-grid { grid-template-columns: 1fr; }
+  .vgr-toolbar { align-items: stretch; }
+  .vgr-control,
+  .vgr-control select { width: 100%; }
+  .vgr-count { width: 100%; margin-left: 0 !important; }
+  .vgr-kpi-grid { grid-template-columns: 1fr; }
+  .vgr-run-row { grid-template-columns: 1fr; }
+  .vgr-run-select { grid-template-columns: 1fr; }
+  .vgr-run-links { justify-content: flex-start; max-width: none; }
+  .vgr-latency-card { grid-template-columns: 1fr; }
+  .vgr-latency-card dl { grid-template-columns: repeat(2, auto 1fr); }
+}
+.vgr-pr-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.vgr-pr-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.08);
+  color: inherit;
+  font-size: 0.82rem;
+  text-decoration: none;
+}
+
+.vgr-pr-chip:hover { border-color: rgba(99, 102, 241, 0.75); }
+.vgr-muted { color: var(--md-default-fg-color--light); font-size: 0.86rem; }
+
+.vgr-compare-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.vgr-compare-head p { margin: 0; }
+.vgr-compare-head small { color: var(--md-default-fg-color--light); }
+
+.vgr-delta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+  gap: 0.75rem;
+}
+
+.vgr-delta-card {
+  padding: 0.85rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-left: 4px solid #94a3b8;
+  border-radius: 0.55rem;
+  background: var(--md-code-bg-color);
+}
+
+.vgr-delta-card.is-improved { border-left-color: #16a34a; }
+.vgr-delta-card.is-regressed { border-left-color: #dc2626; }
+.vgr-delta-card div { display: flex; justify-content: space-between; gap: 0.5rem; }
+.vgr-delta-card small { color: var(--md-default-fg-color--light); }
+.vgr-delta-card p { margin: 0.45rem 0 0.2rem; font-variant-numeric: tabular-nums; }
+.vgr-delta-card span { font-size: 0.8rem; font-weight: 700; }
+.vgr-delta-card.is-improved span { color: #16a34a; }
+.vgr-delta-card.is-regressed span { color: #dc2626; }
+
+@media (max-width: 700px) {
+  .vgr-compare-head { align-items: flex-start; flex-direction: column; }
+}
+
+/* ---------------------------------------------------------------------------
+   Additive stage decomposition
+
+   Hue carries the stage (teal prefill, indigo decode, amber host) and lightness
+   carries compute versus idle, so the five fill slots below are the whole
+   palette. Each slot is one rule serving three consumers at once: the SVG mark
+   (fill), the HTML legend swatch (background), and the label ink (the descendant
+   text rule). A browser drops the property that does not apply -- `fill` on an
+   <i>, `background` on a <rect> -- which is why one class can carry all three.
+
+   The five hex values are fixed rather than mapped onto --vgr-*: the two pale
+   idle slots have no existing token, and the approved figure pairs each stage
+   with a specific light/dark twin.
+
+   Ink is white on all three dark slots. The prototype inked the amber host bar
+   dark inside Band B but white inside Band A; white on amber measures 5.05:1
+   against 3.51:1 for the dark ink, so white clears WCAG AA in both places.
+   --------------------------------------------------------------------------- */
+.vgr-stage {
+  --vgr-stage-prefill-gpu: #0f766e;
+  --vgr-stage-prefill-idle: #99f6e4;
+  --vgr-stage-decode-gpu: #4338ca;
+  --vgr-stage-decode-idle: #c7d2fe;
+  --vgr-stage-host: #b45309;
+  --vgr-stage-ink-on-dark: #ffffff;
+  --vgr-stage-ink-on-pale: #0f172a;
+}
+
+/* The shared 260px floor on .vgr-chart would pad the 242px Band A figure with
+   dead space above and below it. */
+.vgr-stage .vgr-chart { min-height: 0; }
+
+.vgr-stage-fill-prefill-gpu { fill: var(--vgr-stage-prefill-gpu); background: var(--vgr-stage-prefill-gpu); }
+.vgr-stage-fill-prefill-idle { fill: var(--vgr-stage-prefill-idle); background: var(--vgr-stage-prefill-idle); }
+.vgr-stage-fill-decode-gpu { fill: var(--vgr-stage-decode-gpu); background: var(--vgr-stage-decode-gpu); }
+.vgr-stage-fill-decode-idle { fill: var(--vgr-stage-decode-idle); background: var(--vgr-stage-decode-idle); }
+.vgr-stage-fill-host { fill: var(--vgr-stage-host); background: var(--vgr-stage-host); }
+
+.vgr-stage-fill-prefill-gpu text,
+.vgr-stage-fill-decode-gpu text,
+.vgr-stage-fill-host text { fill: var(--vgr-stage-ink-on-dark); }
+.vgr-stage-fill-prefill-idle text,
+.vgr-stage-fill-decode-idle text { fill: var(--vgr-stage-ink-on-pale); }
+
+.vgr-stage-name { fill: var(--vgr-stage-ink-on-dark); font: 600 10px "Space Grotesk", sans-serif; }
+.vgr-stage-value { fill: var(--vgr-stage-ink-on-dark); font: 600 11px "IBM Plex Mono", monospace; }
+.vgr-stage-strong { fill: var(--vgr-ink); font: 700 13px "IBM Plex Mono", monospace; }
+.vgr-stage-lane { fill: var(--vgr-ink); font: 600 12px "Space Grotesk", sans-serif; }
+.vgr-stage-lane-group {
+  fill: var(--vgr-muted);
+  font: 700 10px "IBM Plex Mono", monospace;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+/* Leader tags hang outside the bar group, so they sit on the panel background
+   rather than on a fill and keep the page ink. */
+.vgr-stage-leader { fill: #5c7183; font: 500 10px "IBM Plex Mono", monospace; }
+.vgr-stage-zero { stroke: rgba(20, 36, 51, 0.45); stroke-width: 1; stroke-dasharray: 4 3; }
+.vgr-stage-panel { fill: rgba(30, 80, 110, 0.045); }
+/* Projection, not measurement: the head/tail split of host_overhead. Opacity
+   goes on the rect alone, so the label above it stays fully legible. */
+.vgr-stage-projected { opacity: 0.55; }
+
+.vgr-stage .vgr-profile-legend { margin-bottom: 0.6rem; }
+/* The note directly above the anchor table zeroes its own bottom margin, so the
+   theme's heading margin is what separates the two -- and at the theme's default
+   h3 size the subheading would outrank the section's own h2. */
+.vgr-stage h3 {
+  margin: 1.5rem 0 0.6rem;
+  color: var(--vgr-ink);
+  font-size: 0.98rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.vgr-stage-anchors .vgr-breakdown-table { min-width: 1140px; }
+.vgr-stage-anchors .vgr-breakdown-table thead th:nth-child(3),
+.vgr-stage-anchors .vgr-breakdown-table thead th:nth-child(4) { white-space: nowrap; }
+.vgr-stage-anchors .vgr-breakdown-table th,
+.vgr-stage-anchors .vgr-breakdown-table td { vertical-align: top; padding: 0.55rem 0.68rem; }
+.vgr-stage-anchors .vgr-breakdown-table td {
+  text-align: left;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.76rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+/* break-word, not anywhere: `anywhere` also lowers the column's minimum content
+   width, so the table shrinks it and breaks identifiers like
+   AsyncGPUBeamOutput.get_output mid-token. */
+.vgr-stage-anchors .vgr-breakdown-table td code { font-size: 0.7rem; overflow-wrap: break-word; }
+.vgr-stage-anchors .vgr-breakdown-table td:nth-child(3),
+.vgr-stage-anchors .vgr-breakdown-table td:nth-child(4) {
+  text-align: right;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.84rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
